@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero.png" width="100%" alt="LIBRA 液态玻璃风格横幅与白发紫瞳龙形助手形象" />
+</p>
+
 # LIBRA
 
 个人项目索引，按用途整理 GitHub 上的公开仓库。项目处于不同阶段，目录不代表所有功能都已完成或通过完整运行验收。
